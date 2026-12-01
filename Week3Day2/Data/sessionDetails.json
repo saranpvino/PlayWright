@@ -1,0 +1,201 @@
+{
+  "cookies": [
+    {
+      "name": "CookieConsentPolicy",
+      "value": "0:0",
+      "domain": "login.salesforce.com",
+      "path": "/",
+      "expires": 1827470186.636935,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "LSKey-c$CookieConsentPolicy",
+      "value": "0:0",
+      "domain": "login.salesforce.com",
+      "path": "/",
+      "expires": 1827470186.637169,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "BrowserId",
+      "value": "M9iZk-u_EfG-Vfmva8sGKw",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1827470186.637244,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "email_ux_rollout",
+      "value": "1:100:1",
+      "domain": "login.salesforce.com",
+      "path": "/",
+      "expires": 1811486186.637287,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CookieConsentPolicy",
+      "value": "0:0",
+      "domain": "ind144.sfdc-ppgy19.salesforce.com",
+      "path": "/",
+      "expires": 1827470186.765849,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "LSKey-c$CookieConsentPolicy",
+      "value": "0:0",
+      "domain": "ind144.sfdc-ppgy19.salesforce.com",
+      "path": "/",
+      "expires": 1827470186.76591,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "gid-s",
+      "value": "eyJraWQiOiIxOjI6QTdFOTJEMkZFNDdBNzkxNDdBMkM0QjA1MkM4RkFBQjQwMjRERjI2RkE4Njc4MkQzNDI2MkY4MDcwQjk0RDg1Qjo3ODkxNjdiMy1hZTM1LTQ4N2EtYjI3ZS0yZTI5MjU1MmQwZWQuMDQyM2Y4NTYtYzg3ZS00YmQ0LWI3ZjctM2E0NzljZGE1NzBiIiwiYWxnIjoiRVMyNTYifQ.eyJpc3MiOiJnaWQtbG9naW4iLCJzdWIiOiI1YTA1N2IyNC1jOWY3LTQ3ZTItYjc0OS1jYWU1ZDczNzE3YTAiLCJhdWQiOiJnaWQtbG9naW4iLCJpYXQiOjE3OTU5MzQxODcsIm5iZiI6MTc5NTkzNDE4NywiZXhwIjoxNzk1OTM3Nzg3LCJqdGkiOiI1MjBkMDQ1NC04NWQ3LTQxZjctOGUzNi1hNzEyNGJiMTFjMzkiLCJ3b3JrZmxvd19pZCI6IjM3Njg4MDFmLTZhNjAtNDM3Ni1hOWY5LTFlOGQ1NGYxNTExYyIsIm15X2RvbWFpbl9kaXNjb3ZlcnlfZmxvdyI6ZmFsc2UsInVzZXJfaW5wdXRfaWRlbnRpZmllciI6InNhcmFucHZpbm9AZ21haWwuY29tIiwidGVuYW50X2xvZ2luX3VybCI6Imh0dHBzOi8vb3JnZmFybS1jMWFjNTM1YWJjLWRldi1lZC5kZXZlbG9wLm15LnNhbGVzZm9yY2UuY29tIiwidGVuYW50X2tleSI6ImNvcmUvcHJvZC8wMERnNzAwMDAwUW1hdjRFQUIiLCJ0ZW5hbnRfdXNlcl9rZXkiOiIwMDVnNzAwMDAwSTNRWUhBQTMiLCJwaG90b191cmwiOm51bGwsImNpcGhlcl9zdWl0ZSI6IlRMU19BRVNfMjU2X0dDTV9TSEEzODQgVExTdjEuMyA0NDMifQ.RqbLa2F-hqdYm9vpkpNvyX1HTwYWbc6nDnutTcM8wnCBMe6SLUieunoOjnf-aoOV714SgFowJXDuEseEoV9m4w",
+      "domain": "login.salesforce.com",
+      "path": "/",
+      "expires": 1795937788.052739,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "csrfToken",
+      "value": "92cde0d8-2694-49ae-9d7a-cdb7113377f1",
+      "domain": "login.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-c1ac535abc-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": 1827470188.55876,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "LSKey-c$CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-c1ac535abc-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": 1827470188.558872,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "disco",
+      "value": "g7:00Dg700000Qmav4:005g700000I3QYH:3",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "autocomplete",
+      "value": "1",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1801118188.55896,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid",
+      "value": "00Dg700000Qmav4!AQEAQMFXMIEpyurfParC93TihK5idQ6adxKKRm1hcMxnuHMHQQxlzWMGnoKYNaC0yT4YA6CblOZ.Nra9XsuWdJzdqrmfeiXA",
+      "domain": "orgfarm-c1ac535abc-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid_Client",
+      "value": "700000I3QYH700000Qmav4",
+      "domain": "orgfarm-c1ac535abc-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "clientSrc",
+      "value": "106.222.220.129",
+      "domain": "orgfarm-c1ac535abc-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "oid",
+      "value": "00Dg700000Qmav4",
+      "domain": "orgfarm-c1ac535abc-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": 1827470188.55937,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "79eb100099b9a8bf",
+      "value": "3:false:.develop.my.salesforce.com",
+      "domain": ".develop.my.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://login.salesforce.com",
+      "localStorage": [
+        {
+          "name": "passkeyEnabled",
+          "value": "false"
+        },
+        {
+          "name": "rememberMe",
+          "value": "true"
+        },
+        {
+          "name": "currentEmail",
+          "value": "saranpvino@gmail.com"
+        },
+        {
+          "name": "currentFlow",
+          "value": "login"
+        },
+        {
+          "name": "savedLogins",
+          "value": "[{\"identifier\":\"saranpvino@gmail.com\",\"passkeyEnabled\":false,\"lastUsed\":1795934188054,\"markedForDelete\":false,\"lastLoginMethods\":[[\"5a057b24-c9f7-47e2-b749-cae5d73717a0_core/prod/00Dg700000Qmav4EAB\",\"Email\"]]}]"
+        }
+      ]
+    }
+  ]
+}
