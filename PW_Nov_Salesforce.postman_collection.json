@@ -1,0 +1,319 @@
+{
+  "info": {
+    "_postman_id": "c66fd3d8-2ae2-4c5f-909d-69151bb2d6fc",
+    "name": "PW_Nov_Salesforce",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "46096749"
+  },
+  "item": [
+    {
+      "name": "Get Access Token",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "console.clear()",
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "let responseBody = pm.response.json();",
+              "console.log(responseBody)",
+              "",
+              "let Sf_acctoken=responseBody.access_token",
+              "console.log(Sf_acctoken)",
+              "",
+              "//access token set at collection level",
+              "pm.collectionVariables.set(\"AccTkn\",Sf_acctoken)",
+              "",
+              "let Inst_Url=responseBody.instance_url",
+              "console.log(Inst_Url)",
+              "",
+              "//Instance url at global level",
+              "pm.globals.set(\"InstanceUrl\",Inst_Url)"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/x-www-form-urlencoded"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "grant_type",
+              "value": "client_credentials"
+            },
+            {
+              "key": "client_id",
+              "value": "{{salesforce_consumer_key_0icq}}"
+            },
+            {
+              "key": "client_secret",
+              "value": "96B14EEF9356E6B72D21A862976D249C27AC0783568959551A18B076F0501F40"
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{InstanceUrl}}/services/oauth2/token",
+          "host": [
+            "{{InstanceUrl}}"
+          ],
+          "path": [
+            "services",
+            "oauth2",
+            "token"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CreateAccount",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "console.clear()",
+              "pm.test(\"Status code is 201\", function () {",
+              "    pm.response.to.have.status(201);",
+              "});",
+              "",
+              "let responseBody = pm.response.json();",
+              "console.log(responseBody)",
+              "",
+              "let Account_Id=responseBody.id",
+              "console.log(Account_Id)",
+              "",
+              "//leadId set at environment level",
+              "pm.environment.set(\"SfAccount_Id\",Account_Id)"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{AccTkn}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"Name\":\"TestAccountSFNew\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{InstanceUrl}}/services/data/v68.0/sobjects/Account",
+          "host": [
+            "{{InstanceUrl}}"
+          ],
+          "path": [
+            "services",
+            "data",
+            "v68.0",
+            "sobjects",
+            "Account"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ReadAccount",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{AccTkn}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "Appli"
+          }
+        ],
+        "url": {
+          "raw": "{{InstanceUrl}}/services/data/v68.0/sobjects/Account/{{SfAccount_Id}}",
+          "host": [
+            "{{InstanceUrl}}"
+          ],
+          "path": [
+            "services",
+            "data",
+            "v68.0",
+            "sobjects",
+            "Account",
+            "{{SfAccount_Id}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "UpdateAccount",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 204\", function () {",
+              "    pm.response.to.have.status(204);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{AccTkn}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"Name\":\"TestAccountSFOld\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{InstanceUrl}}/services/data/v68.0/sobjects/Account/{{SfAccount_Id}}",
+          "host": [
+            "{{InstanceUrl}}"
+          ],
+          "path": [
+            "services",
+            "data",
+            "v68.0",
+            "sobjects",
+            "Account",
+            "{{SfAccount_Id}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DeleteAccount",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 204\", function () {",
+              "    pm.response.to.have.status(204);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{AccTkn}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{InstanceUrl}}/services/data/v68.0/sobjects/Account/{{SfAccount_Id}}",
+          "host": [
+            "{{InstanceUrl}}"
+          ],
+          "path": [
+            "services",
+            "data",
+            "v68.0",
+            "sobjects",
+            "Account",
+            "{{SfAccount_Id}}"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "salesforce_consumer_key_0icq",
+      "secret": true
+    },
+    {
+      "key": "salesforce_access_token_0bze",
+      "secret": true
+    },
+    {
+      "key": "salesforce_access_token_008j",
+      "secret": true
+    },
+    {
+      "key": "AccTkn",
+      "value": ""
+    }
+  ]
+}
