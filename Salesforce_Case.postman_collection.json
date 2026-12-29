@@ -1,0 +1,149 @@
+{
+  "info": {
+    "_postman_id": "b903c94d-c427-4fbe-a9c5-877a23f24165",
+    "name": "Salesforce_Case",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "46096749"
+  },
+  "item": [
+    {
+      "name": "CreateCase",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 201\", function () {",
+              "    pm.response.to.have.status(201);",
+              "});",
+              "",
+              "let responseBody = pm.response.json();",
+              "console.log(responseBody)",
+              "",
+              "let caseId=responseBody.id",
+              "console.log(caseId)",
+              "pm.globals.set(\"CaseID\",caseId)"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{AccTkn}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"Status\":\"Escalated\", \r\n\"Origin\":\"Email\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{InstanceUrl}}/services/data/v62.0/sobjects/Case",
+          "host": [
+            "{{InstanceUrl}}"
+          ],
+          "path": [
+            "services",
+            "data",
+            "v62.0",
+            "sobjects",
+            "Case"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "FetchCase",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{AccTkn}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{InstanceUrl}}/services/data/v62.0/sobjects/Case/{{CaseID}}",
+          "host": [
+            "{{InstanceUrl}}"
+          ],
+          "path": [
+            "services",
+            "data",
+            "v62.0",
+            "sobjects",
+            "Case",
+            "{{CaseID}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DeleteCase",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{AccTkn}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{InstanceUrl}}/services/data/v59.0/sobjects/case/{{CaseID}}",
+          "host": [
+            "{{InstanceUrl}}"
+          ],
+          "path": [
+            "services",
+            "data",
+            "v59.0",
+            "sobjects",
+            "case",
+            "{{CaseID}}"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
